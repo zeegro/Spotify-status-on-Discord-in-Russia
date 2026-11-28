@@ -44,7 +44,7 @@
 
 
 ## 🐛 Баги и проблемы
-Если скрипт не работает или возникли ошибки — создайте [Issue](https://github.com//zeegro/Spotify-status-on-Discord-in-Russia/issues) с описанием проблемы.
+Если скрипт не работает или возникли ошибки — ~~создайте [Issue](https://github.com//zeegro/Spotify-status-on-Discord-in-Russia/issues) с описанием проблемы~~ решите их сами.
 
 
 # ⚠️ Дисклеймер
